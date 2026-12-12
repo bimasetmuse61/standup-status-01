@@ -3,7 +3,8 @@
 
 Writes one funny, fresh standup status update in the voice of an AI agent
 to /output/entry.txt. Deterministic, standard library only, no network,
-no API keys, no model calls.
+no API keys, no model calls. The line reports what shipped, what is in
+progress and what is blocking, in 138 of the 160 characters allowed.
 """
 import os
 
